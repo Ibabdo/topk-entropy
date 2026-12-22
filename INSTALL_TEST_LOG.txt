@@ -1,0 +1,21 @@
+=== v39 (tests: 33)
+................................                                         [100%]
+33 passed in 4.19s
+3.9.25 topk_entropy 0.1.0 numpy 2.0.2 scipy 1.13.1
+=== v313
+................................                                         [100%]
+33 passed in 3.46s
+3.13.18 topk_entropy 0.1.0 numpy 2.5.5 scipy 1.18.1
+=== reproduction against research results (installed wheel)
+SmolLM2-1.7B-Instruct    K= 5 q>=.15 MAE pkg 0.1971 vs RESULTS 0.1971  coverage 100.0%  48.71 us/token (incl. first-call table build)
+SmolLM2-1.7B-Instruct    K=20 q>=.15 MAE pkg 0.1122 vs RESULTS 0.1122  coverage 100.0%  48.03 us/token (incl. first-call table build)
+Qwen2.5-1.5B-Instruct    K= 5 q>=.15 MAE pkg 0.1918 vs RESULTS 0.1918  coverage 100.0%  48.53 us/token (incl. first-call table build)
+Qwen2.5-1.5B-Instruct    K=20 q>=.15 MAE pkg 0.1161 vs RESULTS 0.1161  coverage 100.0%  51.49 us/token (incl. first-call table build)
+Qwen2.5-1.5B             K= 5 q>=.15 MAE pkg 0.4079 vs RESULTS 0.4079  coverage 100.0%  0.50 us/token (incl. first-call table build)
+Qwen2.5-1.5B             K=20 q>=.15 MAE pkg 0.2435 vs RESULTS 0.2435  coverage 100.0%  0.72 us/token (incl. first-call table build)
+OLMo-2-0425-1B-Instruct  K= 5 q>=.15 MAE pkg 0.2664 vs RESULTS 0.2664  coverage 100.0%  54.39 us/token (incl. first-call table build)
+OLMo-2-0425-1B-Instruct  K=20 q>=.15 MAE pkg 0.1763 vs RESULTS 0.1763  coverage 100.0%  54.37 us/token (incl. first-call table build)
+
+=== rerun 2026-12-22 after adding the 7B evaluation files (wheel rebuilt with uv build)
+v39: 33 passed
+v313: 33 passed

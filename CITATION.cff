@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the technical note below."
+title: "topk-entropy: full-vocabulary entropy from top-K token log-probabilities"
+version: 0.1.0
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/Ibabdo/topk-entropy"
+authors:
+  - family-names: Abdo
+    given-names: Ibrahim
+keywords: [LLM, entropy, logprobs, uncertainty, perplexity, majorization]
+preferred-citation:
+  type: report
+  title: "Recovering Full-Vocabulary Entropy from Top-K LLM Log-Probabilities: Exact Schur Bounds and a Gaussian-Logit Tail"
+  authors:
+    - family-names: Abdo
+      given-names: Ibrahim
+  year: 2026
+  # doi: TODO (add the Zenodo DOI after upload)

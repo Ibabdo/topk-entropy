@@ -1,0 +1,338 @@
+{
+ "K5 mean Qwen2.5-7B-Instruct-4bit->Qwen2.5-3B-Instruct": {
+  "tau": 1.277735584039244,
+  "exact_flag_rate": 0.15862068965517243,
+  "TE_K": {
+   "flag_rate": 0.0,
+   "F1_vs_exact": 0.0,
+   "wrong_precision": 0.0,
+   "wrong_recall": 0.0
+  },
+  "H_min": {
+   "flag_rate": 0.07241379310344828,
+   "F1_vs_exact": 0.6268656716417911,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.11666666666666667
+  },
+  "H_gauss": {
+   "flag_rate": 0.16896551724137931,
+   "F1_vs_exact": 0.9473684210526315,
+   "wrong_precision": 0.9591836734693877,
+   "wrong_recall": 0.2611111111111111
+  },
+  "exact": {
+   "flag_rate": 0.15862068965517243,
+   "F1_vs_exact": 1.0,
+   "wrong_precision": 0.9565217391304348,
+   "wrong_recall": 0.24444444444444444
+  }
+ },
+ "K5 max Qwen2.5-7B-Instruct-4bit->Qwen2.5-3B-Instruct": {
+  "tau": 3.6821352754767522,
+  "exact_flag_rate": 0.1,
+  "TE_K": {
+   "flag_rate": 0.0,
+   "F1_vs_exact": 0.0,
+   "wrong_precision": 0.0,
+   "wrong_recall": 0.0
+  },
+  "H_min": {
+   "flag_rate": 0.0,
+   "F1_vs_exact": 0.0,
+   "wrong_precision": 0.0,
+   "wrong_recall": 0.0
+  },
+  "H_gauss": {
+   "flag_rate": 0.1206896551724138,
+   "F1_vs_exact": 0.875,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.19444444444444445
+  },
+  "exact": {
+   "flag_rate": 0.1,
+   "F1_vs_exact": 1.0,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.16111111111111112
+  }
+ },
+ "K5 mean Qwen2.5-3B-Instruct->Qwen2.5-7B-Instruct-4bit": {
+  "tau": 1.3258850154875952,
+  "exact_flag_rate": 0.13448275862068965,
+  "TE_K": {
+   "flag_rate": 0.0034482758620689655,
+   "F1_vs_exact": 0.05,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.006097560975609756
+  },
+  "H_min": {
+   "flag_rate": 0.07241379310344828,
+   "F1_vs_exact": 0.7,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.12804878048780488
+  },
+  "H_gauss": {
+   "flag_rate": 0.12413793103448276,
+   "F1_vs_exact": 0.96,
+   "wrong_precision": 0.9722222222222222,
+   "wrong_recall": 0.21341463414634146
+  },
+  "exact": {
+   "flag_rate": 0.13448275862068965,
+   "F1_vs_exact": 1.0,
+   "wrong_precision": 0.9743589743589743,
+   "wrong_recall": 0.23170731707317074
+  }
+ },
+ "K5 max Qwen2.5-3B-Instruct->Qwen2.5-7B-Instruct-4bit": {
+  "tau": 3.2464110050527584,
+  "exact_flag_rate": 0.20689655172413793,
+  "TE_K": {
+   "flag_rate": 0.0,
+   "F1_vs_exact": 0.0,
+   "wrong_precision": 0.0,
+   "wrong_recall": 0.0
+  },
+  "H_min": {
+   "flag_rate": 0.04482758620689655,
+   "F1_vs_exact": 0.3561643835616438,
+   "wrong_precision": 0.9230769230769231,
+   "wrong_recall": 0.07317073170731707
+  },
+  "H_gauss": {
+   "flag_rate": 0.1793103448275862,
+   "F1_vs_exact": 0.9285714285714286,
+   "wrong_precision": 0.9423076923076923,
+   "wrong_recall": 0.29878048780487804
+  },
+  "exact": {
+   "flag_rate": 0.20689655172413793,
+   "F1_vs_exact": 1.0,
+   "wrong_precision": 0.9166666666666666,
+   "wrong_recall": 0.3353658536585366
+  }
+ },
+ "K10 mean Qwen2.5-7B-Instruct-4bit->Qwen2.5-3B-Instruct": {
+  "tau": 1.277735584039244,
+  "exact_flag_rate": 0.15862068965517243,
+  "TE_K": {
+   "flag_rate": 0.020689655172413793,
+   "F1_vs_exact": 0.23076923076923078,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.03333333333333333
+  },
+  "H_min": {
+   "flag_rate": 0.09310344827586207,
+   "F1_vs_exact": 0.7397260273972602,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.15
+  },
+  "H_gauss": {
+   "flag_rate": 0.15862068965517243,
+   "F1_vs_exact": 0.9782608695652174,
+   "wrong_precision": 0.9565217391304348,
+   "wrong_recall": 0.24444444444444444
+  },
+  "exact": {
+   "flag_rate": 0.15862068965517243,
+   "F1_vs_exact": 1.0,
+   "wrong_precision": 0.9565217391304348,
+   "wrong_recall": 0.24444444444444444
+  }
+ },
+ "K10 max Qwen2.5-7B-Instruct-4bit->Qwen2.5-3B-Instruct": {
+  "tau": 3.6821352754767522,
+  "exact_flag_rate": 0.1,
+  "TE_K": {
+   "flag_rate": 0.0,
+   "F1_vs_exact": 0.0,
+   "wrong_precision": 0.0,
+   "wrong_recall": 0.0
+  },
+  "H_min": {
+   "flag_rate": 0.0034482758620689655,
+   "F1_vs_exact": 0.06666666666666667,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.005555555555555556
+  },
+  "H_gauss": {
+   "flag_rate": 0.1103448275862069,
+   "F1_vs_exact": 0.9180327868852459,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.17777777777777778
+  },
+  "exact": {
+   "flag_rate": 0.1,
+   "F1_vs_exact": 1.0,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.16111111111111112
+  }
+ },
+ "K10 mean Qwen2.5-3B-Instruct->Qwen2.5-7B-Instruct-4bit": {
+  "tau": 1.3258850154875952,
+  "exact_flag_rate": 0.13448275862068965,
+  "TE_K": {
+   "flag_rate": 0.020689655172413793,
+   "F1_vs_exact": 0.26666666666666666,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.036585365853658534
+  },
+  "H_min": {
+   "flag_rate": 0.0896551724137931,
+   "F1_vs_exact": 0.8,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.15853658536585366
+  },
+  "H_gauss": {
+   "flag_rate": 0.1310344827586207,
+   "F1_vs_exact": 0.961038961038961,
+   "wrong_precision": 0.9736842105263158,
+   "wrong_recall": 0.22560975609756098
+  },
+  "exact": {
+   "flag_rate": 0.13448275862068965,
+   "F1_vs_exact": 1.0,
+   "wrong_precision": 0.9743589743589743,
+   "wrong_recall": 0.23170731707317074
+  }
+ },
+ "K10 max Qwen2.5-3B-Instruct->Qwen2.5-7B-Instruct-4bit": {
+  "tau": 3.2464110050527584,
+  "exact_flag_rate": 0.20689655172413793,
+  "TE_K": {
+   "flag_rate": 0.0,
+   "F1_vs_exact": 0.0,
+   "wrong_precision": 0.0,
+   "wrong_recall": 0.0
+  },
+  "H_min": {
+   "flag_rate": 0.08275862068965517,
+   "F1_vs_exact": 0.5714285714285714,
+   "wrong_precision": 0.9166666666666666,
+   "wrong_recall": 0.13414634146341464
+  },
+  "H_gauss": {
+   "flag_rate": 0.18620689655172415,
+   "F1_vs_exact": 0.9473684210526315,
+   "wrong_precision": 0.9259259259259259,
+   "wrong_recall": 0.3048780487804878
+  },
+  "exact": {
+   "flag_rate": 0.20689655172413793,
+   "F1_vs_exact": 1.0,
+   "wrong_precision": 0.9166666666666666,
+   "wrong_recall": 0.3353658536585366
+  }
+ },
+ "K20 mean Qwen2.5-7B-Instruct-4bit->Qwen2.5-3B-Instruct": {
+  "tau": 1.277735584039244,
+  "exact_flag_rate": 0.15862068965517243,
+  "TE_K": {
+   "flag_rate": 0.05517241379310345,
+   "F1_vs_exact": 0.5161290322580645,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.08888888888888889
+  },
+  "H_min": {
+   "flag_rate": 0.11379310344827587,
+   "F1_vs_exact": 0.8354430379746836,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.18333333333333332
+  },
+  "H_gauss": {
+   "flag_rate": 0.16206896551724137,
+   "F1_vs_exact": 0.989247311827957,
+   "wrong_precision": 0.9574468085106383,
+   "wrong_recall": 0.25
+  },
+  "exact": {
+   "flag_rate": 0.15862068965517243,
+   "F1_vs_exact": 1.0,
+   "wrong_precision": 0.9565217391304348,
+   "wrong_recall": 0.24444444444444444
+  }
+ },
+ "K20 max Qwen2.5-7B-Instruct-4bit->Qwen2.5-3B-Instruct": {
+  "tau": 3.6821352754767522,
+  "exact_flag_rate": 0.1,
+  "TE_K": {
+   "flag_rate": 0.0,
+   "F1_vs_exact": 0.0,
+   "wrong_precision": 0.0,
+   "wrong_recall": 0.0
+  },
+  "H_min": {
+   "flag_rate": 0.03103448275862069,
+   "F1_vs_exact": 0.47368421052631576,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.05
+  },
+  "H_gauss": {
+   "flag_rate": 0.10344827586206896,
+   "F1_vs_exact": 0.9491525423728814,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.16666666666666666
+  },
+  "exact": {
+   "flag_rate": 0.1,
+   "F1_vs_exact": 1.0,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.16111111111111112
+  }
+ },
+ "K20 mean Qwen2.5-3B-Instruct->Qwen2.5-7B-Instruct-4bit": {
+  "tau": 1.3258850154875952,
+  "exact_flag_rate": 0.13448275862068965,
+  "TE_K": {
+   "flag_rate": 0.041379310344827586,
+   "F1_vs_exact": 0.47058823529411764,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.07317073170731707
+  },
+  "H_min": {
+   "flag_rate": 0.1,
+   "F1_vs_exact": 0.8529411764705882,
+   "wrong_precision": 1.0,
+   "wrong_recall": 0.17682926829268292
+  },
+  "H_gauss": {
+   "flag_rate": 0.1310344827586207,
+   "F1_vs_exact": 0.961038961038961,
+   "wrong_precision": 0.9736842105263158,
+   "wrong_recall": 0.22560975609756098
+  },
+  "exact": {
+   "flag_rate": 0.13448275862068965,
+   "F1_vs_exact": 1.0,
+   "wrong_precision": 0.9743589743589743,
+   "wrong_recall": 0.23170731707317074
+  }
+ },
+ "K20 max Qwen2.5-3B-Instruct->Qwen2.5-7B-Instruct-4bit": {
+  "tau": 3.2464110050527584,
+  "exact_flag_rate": 0.20689655172413793,
+  "TE_K": {
+   "flag_rate": 0.0,
+   "F1_vs_exact": 0.0,
+   "wrong_precision": 0.0,
+   "wrong_recall": 0.0
+  },
+  "H_min": {
+   "flag_rate": 0.1103448275862069,
+   "F1_vs_exact": 0.6956521739130435,
+   "wrong_precision": 0.9375,
+   "wrong_recall": 0.18292682926829268
+  },
+  "H_gauss": {
+   "flag_rate": 0.19310344827586207,
+   "F1_vs_exact": 0.9655172413793104,
+   "wrong_precision": 0.9285714285714286,
+   "wrong_recall": 0.3170731707317073
+  },
+  "exact": {
+   "flag_rate": 0.20689655172413793,
+   "F1_vs_exact": 1.0,
+   "wrong_precision": 0.9166666666666666,
+   "wrong_recall": 0.3353658536585366
+  }
+ }
+}

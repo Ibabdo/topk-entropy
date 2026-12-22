@@ -1,0 +1,32 @@
+prompt: "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nJanet’s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?\nSolve it step by step, briefly. End with 'The answer is <number>.'<|im_end|>\n<|im_start|>assistant\n" 
+logits: mlx.core.float16 (151936,)
+0/290 123 tokens 3s peak 1.1GB
+10/290 1847 tokens 34s peak 1.3GB
+20/290 3496 tokens 63s peak 1.3GB
+30/290 5277 tokens 95s peak 1.3GB
+40/290 6672 tokens 120s peak 1.3GB
+50/290 6727 tokens 121s peak 1.3GB
+60/290 6769 tokens 123s peak 1.3GB
+70/290 6820 tokens 125s peak 1.3GB
+80/290 6884 tokens 126s peak 1.3GB
+90/290 6955 tokens 128s peak 1.3GB
+100/290 7018 tokens 130s peak 1.3GB
+110/290 7067 tokens 132s peak 1.3GB
+120/290 7145 tokens 134s peak 1.3GB
+130/290 7186 tokens 135s peak 1.3GB
+140/290 7246 tokens 137s peak 1.3GB
+150/290 7317 tokens 139s peak 1.3GB
+160/290 7363 tokens 140s peak 1.3GB
+170/290 7437 tokens 142s peak 1.3GB
+180/290 7489 tokens 144s peak 1.3GB
+190/290 7563 tokens 146s peak 1.3GB
+200/290 7608 tokens 148s peak 1.3GB
+210/290 7647 tokens 149s peak 1.3GB
+220/290 7700 tokens 151s peak 1.3GB
+230/290 7760 tokens 152s peak 1.3GB
+240/290 7831 tokens 154s peak 1.3GB
+250/290 7889 tokens 156s peak 1.3GB
+260/290 7941 tokens 158s peak 1.3GB
+270/290 7986 tokens 159s peak 1.3GB
+280/290 8034 tokens 161s peak 1.3GB
+done 8093 163.28728103637695

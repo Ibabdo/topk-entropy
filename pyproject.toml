@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "topk-entropy"
+version = "0.1.0"
+description = "Full-vocabulary entropy and perplexity from top-K token log-probabilities: exact bounds and a Gaussian-logit tail estimate."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Ibrahim Abdo"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.21", "scipy>=1.7"]
+keywords = ["llm", "entropy", "logprobs", "uncertainty", "perplexity"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Repository = "https://github.com/Ibabdo/topk-entropy"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
