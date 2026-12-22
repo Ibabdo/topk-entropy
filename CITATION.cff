@@ -8,6 +8,9 @@ repository-code: "https://github.com/Ibabdo/topk-entropy"
 authors:
   - family-names: Abdo
     given-names: Ibrahim
+    affiliation: Independent researcher
+    email: dr.ibrahim.abd@gmail.com
+    orcid: "https://orcid.org/0009-0009-3189-2981"
 keywords: [LLM, entropy, logprobs, uncertainty, perplexity, majorization]
 preferred-citation:
   type: report
@@ -15,5 +18,7 @@ preferred-citation:
   authors:
     - family-names: Abdo
       given-names: Ibrahim
+      orcid: "https://orcid.org/0009-0009-3189-2981"
   year: 2026
-  # doi: TODO (add the Zenodo DOI after upload)
+  doi: 10.5281/zenodo.25516454
+  url: "https://doi.org/10.5281/zenodo.25516454"

@@ -117,7 +117,7 @@ This work was done with substantial help from AI assistants (Anthropic's Claude 
 
 If you use this package, please cite the technical note (see `CITATION.cff`):
 
-> I. Abdo. *Recovering Full-Vocabulary Entropy from Top-K LLM Log-Probabilities: Exact Schur Bounds and a Gaussian-Logit Tail.* Technical note, 2026. DOI: TODO
+> I. Abdo. *Recovering Full-Vocabulary Entropy from Top-K LLM Log-Probabilities: Exact Schur Bounds and a Gaussian-Logit Tail.* Technical note, Zenodo, 2026. [doi:10.5281/zenodo.25516454](https://doi.org/10.5281/zenodo.25516454)
 
 For the bounds, please also cite the prior work they extend: A. Aw and N. A. Rosenberg, *J. Math. Biol.* 77 (2018); M. L. Morrison and N. A. Rosenberg, *J. Math. Biol.* 87 (2023).
 

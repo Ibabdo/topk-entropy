@@ -1,6 +1,6 @@
 # Top-K entropy reconstruction on real LLM logits: results
 
-20 Dec 2026. Tests the handover "Top-K Truncated-Logprob Entropy & Perplexity Reconstruction for LLMs" on real full-vocabulary softmax outputs. Estimator code is the handover's `topk_entropy.py`, used verbatim.
+20 Dec 2026. Tests the handover "Top-K Truncated-Logprob Entropy & Perplexity Reconstruction for LLMs" on real full-vocabulary softmax outputs. Estimator code is the handover's `topk_entropy.py`, used verbatim. ("The handover" is the original research brief that proposed the estimators; its reference code is `handover_reference.py`.)
 
 ## Verdict: Go on the handover's criteria, with two corrections to the story
 
@@ -128,7 +128,7 @@ Entropy Sentinel ([arXiv 2601.09001](https://arxiv.org/html/2601.09001v3)) uses 
 
 # Part 2 (20 Dec 2026, evening): improving the tail model
 
-**Result: the mass-matched Gaussian-logit tail (`H_gauss`, suggested by the person's other model) is the best estimator tested, and it has zero fitted parameters.** On uncertain tokens it cuts Zipf-match's error by 1.6x to 2.8x and `TE@K`'s by 10x to 19x. It beats the leave-one-model-out linear recalibration (which needs training data) on both Qwen models, ties it on SmolLM2, and trails it by 0.01–0.02 nats on OLMo-2. Bias drops from Zipf's +0.2 to +0.6 nats to between −0.1 and +0.07 nats on the instruct models.
+**Result: the mass-matched Gaussian-logit tail (`H_gauss`, suggested by Google's Gemini during the design discussion) is the best estimator tested, and it has zero fitted parameters.** On uncertain tokens it cuts Zipf-match's error by 1.6x to 2.8x and `TE@K`'s by 10x to 19x. It beats the leave-one-model-out linear recalibration (which needs training data) on both Qwen models, ties it on SmolLM2, and trails it by 0.01–0.02 nats on OLMo-2. Bias drops from Zipf's +0.2 to +0.6 nats to between −0.1 and +0.07 nats on the instruct models.
 
 What was tried, all on the same saved captures (no model re-run):
 1. **`H_curv`**: a curved tail, ln p_j = ln p_(K) − γ·x − (c/2)·x² with x = ln(j/K). γ is mass-matched per token, as in Zipf. c is one constant per K, chosen on the other three models. The real tails fit this shape: the median fitted curvature on uncertain tokens was 0.09–0.27 on every model. It ties `H_cal` and halves Zipf's error, but it needs that one fitted constant. A per-token adaptive c, predicted from top-K features, was no better and is dropped.
